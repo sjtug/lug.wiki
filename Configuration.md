@@ -24,3 +24,15 @@ interval: 6 # Interval between sync in seconds
 path: /tmp/putty # Output directory
 name: putty # Required
 ```
+
+### Shell Script
+
+All config items will be forwarded to the script as environmental variables, with an additional
+LUG_ prefix.
+
+```yaml
+type: shell_script # required
+script: /path/to/your/script # required
+interval: 6 # Interval between sync in seconds
+name: shell # Required
+```
