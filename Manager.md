@@ -14,5 +14,5 @@ functions are all synchronized.
 
 ## Status struct
 
-Status holds the status of a manager and all its workers. `GetStatus()` can get
+`Status` holds the status of a manager and all its workers. `GetStatus()` can get
 a snapshot (currently not atomic, however,) from a manager.
