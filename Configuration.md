@@ -11,5 +11,16 @@ repos:
       path: /tmp/putty # Output directory
       name: putty # Required
 # You can add more repos here, different repos may have different worker types,
-# refer to Workers section for detailed explanation
+# refer to Worker Types section for detailed explanation
+```
+
+## Worker Types
+### Rsync
+
+```yaml
+type: rsync # required
+source: rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mirror/ # with rsync:// prefix
+interval: 6 # Interval between sync in seconds
+path: /tmp/putty # Output directory
+name: putty # Required
 ```
