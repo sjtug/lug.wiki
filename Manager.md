@@ -1,5 +1,3 @@
-# Manager
-
 Manager is in charge of dispatching workers.
 
 ## Manager struct
