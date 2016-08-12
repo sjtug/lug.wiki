@@ -10,6 +10,7 @@ repos:
       interval: 6 # Interval between sync
       path: /tmp/putty # Output directory
       name: putty # Required
+      rlimit_mem: 200M # Optional, maximum memory can be used
 # You can add more repos here, different repos may have different worker types,
 # refer to Worker Types section for detailed explanation
 ```
