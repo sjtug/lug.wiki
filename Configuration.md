@@ -4,6 +4,7 @@ Configuration file can be specified by `-c {config.yaml}`.
 ```yaml
 interval: 3 # Interval between pollings
 loglevel: 5 # 0-5. 0 for ERROR and 5 for DEBUG
+logstashaddr: "172.0.0.4:6000" # TCP Address of logstash. empty means no logstash support
 repos:
     - type: rsync # Config for repo1
       source: rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mirror/
@@ -37,3 +38,13 @@ script: /path/to/your/script # required
 interval: 6 # Interval between sync in seconds
 name: shell # Required
 ```
+
+## Utilities
+Utilities are functions that work on multiple kinds of workers.
+
+### Rlimit
+Add
+```
+    rlimit_mem: 200M
+```
+in config of each repo to limit the memory that worker can use.
