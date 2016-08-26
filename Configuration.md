@@ -52,7 +52,7 @@ in config of each repo to limit the memory that worker can use.
 ## JSON Restful API
 By default `lug` listens on address `:7001`, which could be overwritten by `-j ADDR`.
 
-If both `-cert` and `-key` is provided, HTTPS instead of HTTP protocol will be used.
+If both `-cert` and `-key` are provided, HTTPS instead of HTTP protocol will be used.
 
 ```go
 rest.Get("/lug/v1/manager", r.getManagerStatus),     // return manager.Status object
@@ -62,3 +62,5 @@ rest.Delete("/lug/v1/manager", r.exitManager),       // no return value
 ```
 
 Currently all request has no required param.
+
+Since no authentication is required, we suggest running this API behind a nginx reverse proxy with authentication method.
