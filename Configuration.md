@@ -48,3 +48,17 @@ Add
     rlimit_mem: 200M
 ```
 in config of each repo to limit the memory that worker can use.
+
+## JSON Restful API
+By default `lug` listens on address `:7001`, which could be overwritten by `-j ADDR`.
+
+If both `-cert` and `-key` is provided, HTTPS instead of HTTP protocol will be used.
+
+```go
+rest.Get("/lug/v1/manager", r.getManagerStatus),     // return manager.Status object
+rest.Post("/lug/v1/manager/start", r.startManager),  // no return value
+rest.Post("/lug/v1/manager/stop", r.stopManager),    // no return value
+rest.Delete("/lug/v1/manager", r.exitManager),       // no return value
+```
+
+Currently all request has no required param.
