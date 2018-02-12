@@ -39,6 +39,17 @@ interval: 6 # Interval between sync in seconds
 name: shell # Required
 ```
 
+### External
+
+External worker is a special type of worker. It simply does nothing and always returns `{Idle: false, Result: true}`.
+Utilities will not be executed. Any key except `name`/`type` will be ignored.
+
+```yaml
+name: external_worker
+type: external
+any_key: any_value
+```
+
 ## Utilities
 Utilities are functions that work on multiple kinds of workers.
 
