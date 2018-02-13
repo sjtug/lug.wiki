@@ -4,6 +4,20 @@ Configuration file can be specified by `-c {config.yaml}`.
 ```yaml
 interval: 3 # Interval between pollings
 loglevel: 5 # 0-5. 0 for ERROR and 5 for DEBUG
+# Prometheus metrics are exposed at http://exporter_address/metrics
+exporter_address: :8081
+
+## logstash sink. Lug will send all logs to this address
+# logstash_address: logstash.metrics.foobar.com:1234
+
+# Address where JSON API will be served
+json_api:
+    address: :7001
+    # certfile: "/foobar/tls.cer" # unspecified = use plain HTTP
+    # keyfile: "/foobar/foobar.com.key"
+    # username: "example" # HTTP basic auth
+    # password: "example"
+
 logstashaddr: "172.0.0.4:6000" # TCP Address of logstash. empty means no logstash support
 repos:
     - type: rsync # Config for repo1
