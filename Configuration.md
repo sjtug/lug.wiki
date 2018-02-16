@@ -66,6 +66,8 @@ type: external
 any_key: any_value
 ```
 
+Note that this could be used to [guide `gen_caddyfile.sh` to generate reverse proxy](https://github.com/sjtug/lug/wiki/Generate-Caddyfile).
+
 ## Utilities
 Utilities are functions that work on multiple kinds of workers.
 
