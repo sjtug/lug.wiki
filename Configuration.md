@@ -82,9 +82,9 @@ If both `-cert` and `-key` are provided, HTTPS instead of HTTP protocol will be 
 ```go
 rest.Get("/lug/v1/manager", r.getManagerStatus),     // return manager.Status object
 rest.Get("/lug/v1/manager/summary", r.getManagerSummary),     // return manager.Status object without stderr/stdout
-rest.Post("/lug/v1/manager/start", r.startManager),  // no return value
-rest.Post("/lug/v1/manager/stop", r.stopManager),    // no return value
-rest.Delete("/lug/v1/manager", r.exitManager),       // no return value
+rest.Post("/lug/v1/admin/manager/start", r.startManager),  // no return value
+rest.Post("/lug/v1/admin/manager/stop", r.stopManager),    // no return value
+rest.Delete("/lug/v1/admin/manager", r.exitManager),       // no return value
 ```
 
 Currently all request has no required param.
