@@ -15,10 +15,6 @@ exporter_address: :8081
 # Address where JSON API will be served
 json_api:
     address: :7001
-    # certfile: "/foobar/tls.cer" # unspecified = use plain HTTP
-    # keyfile: "/foobar/foobar.com.key"
-    # username: "example" # HTTP basic auth
-    # password: "example"
 
 logstashaddr: "172.0.0.4:6000" # TCP Address of logstash. empty means no logstash support
 repos:
