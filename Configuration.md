@@ -37,6 +37,7 @@ source: rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mi
 interval: 6 # Interval between sync in seconds
 path: /tmp/putty # Output directory
 name: putty # Required
+# exclude_hidden: true # Exclude hidden files from upstream. By default this is not enabled
 ```
 
 ### Shell Script
