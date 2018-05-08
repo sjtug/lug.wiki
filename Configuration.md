@@ -57,7 +57,7 @@ name: shell # Required
 
 ### External
 
-External worker is a special type of worker. It simply does nothing and always returns `{Idle: false, Result: true}`.
+External worker is a special type of worker. It simply does nothing and always returns `{Idle: true, Result: true}`.
 Utilities will not be executed. Any key except `name`/`type` will be ignored.
 
 ```yaml
