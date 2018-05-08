@@ -4,6 +4,7 @@ Configuration file can be specified by `-c {config.yaml}`.
 ```yaml
 interval: 3 # Interval between pollings
 loglevel: 5 # 0-5. 0 for ERROR and 5 for DEBUG
+concurrent_limit: 3 # number of workers that can run at the same time
 # Prometheus metrics are exposed at http://exporter_address/metrics
 exporter_address: :8081
 
