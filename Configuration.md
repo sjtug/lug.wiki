@@ -29,7 +29,9 @@ repos:
 ```
 
 ## Worker Types
-### Rsync
+### ~~~Rsync~~~
+
+**Since 0.10, `rsync` worker is moved out of this project. Users may want to use [`rsync.sh`](https://github.com/sjtug/mirror-docker/blob/v2/lug/worker-script/rsync.sh) with `shell_script` worker. **
 
 ```yaml
 type: rsync # required
