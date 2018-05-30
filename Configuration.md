@@ -25,6 +25,8 @@ repos:
       path: /tmp/putty # Output directory
       name: putty # Required
       rlimit_mem: 200M # Optional, maximum memory can be used
+      retry: 3 # Numbers of retry when failed, by default 3 (ver 0.12+)
+      retry_interval: 3 # Seconds between retry, by default 3 (ver 0.12+)
 # You can add more repos here, different repos may have different worker types,
 # refer to Worker Types section for detailed explanation
 ```
