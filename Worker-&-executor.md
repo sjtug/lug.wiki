@@ -22,3 +22,7 @@ Status defines the struct of status of worker.
 `Idle` represents whether the worker is idle.
 
 `LastFinished` is the time of last successful sync
+
+## executor
+
+`executor` is an abstract interface for one-shot tasks. If every sync command can be abstracted into executing one command, then you can implement a class satisfying `executor` interface, then use `invokeExecutorWorker` to wrap it into a `worker`.
