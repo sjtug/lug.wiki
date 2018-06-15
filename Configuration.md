@@ -8,6 +8,10 @@ concurrent_limit: 3 # number of workers that can run at the same time
 # Prometheus metrics are exposed at http://exporter_address/metrics
 exporter_address: :8081
 
+dummy: # you can insert anything here. The main use is to define yaml anchors
+    common: &common_interval
+        interval: 3600 # Interval between sync
+
 #logstash:
 #   address: listener.logz.io:5050 # logstash sink. Lug will send all logs to this address
 #   additional_fields:
@@ -21,7 +25,7 @@ logstashaddr: "172.0.0.4:6000" # TCP Address of logstash. empty means no logstas
 repos:
     - type: rsync # Config for repo1
       source: rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mirror/
-      interval: 6 # Interval between sync
+      <<: *common_interval # will insert interval: 3600 here. 3600s between syncs
       path: /tmp/putty # Output directory
       name: putty # Required
       rlimit_mem: 200M # Optional, maximum memory can be used
